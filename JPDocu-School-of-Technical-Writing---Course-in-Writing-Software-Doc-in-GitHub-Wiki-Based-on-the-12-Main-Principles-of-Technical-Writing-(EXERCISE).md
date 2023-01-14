@@ -1,6 +1,6 @@
 # Course Exercise
 ## Challenges
-![POWERPNT_0CY19Ns8UQ](https://user-images.githubusercontent.com/49046867/212470251-8f29a37d-f96c-4aba-95df-f1b0049b9e69.png)
+
 
 ### 1.
 
