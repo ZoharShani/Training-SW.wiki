@@ -28,10 +28,13 @@ Syntax:
 ### 8.
 
 ### 9.
+![POWERPNT_girlEgmx83](https://user-images.githubusercontent.com/49046867/212474218-8d2a16d5-b9e7-442c-971f-8f6b61493215.png)
 
 Syntax:
 <div align="left">
-<a href="https://www.youtube.com/watch?v=Z-vZuBXoCmk">
-<img src="https://img.youtube.com/vi/Z-vZuBXoCmk/o.jpg"style="width:100%;">
+<a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+<img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/o.jpg"style="width:100%;">
 </a>
 </div>
+
+Instructor example page: https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/wiki/This-is-My-First-Page-Here
